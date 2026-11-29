@@ -43,11 +43,11 @@ export default function About() {
       <p className="mb-3">
         My core stack is{" "}
         <span className="font-medium">
-          Next.js/React, Angular, TypeScript, Node.js, and PostgreSQL
+          Next.js/react, react-native (mobile apps), TypeScript, Node.js/Express, and MySQL/PostgreSQL
         </span>
         , along with experience in{" "}
         <span className="font-medium">
-          Python, LangChain, LLMs, RAG.
+          Python and AI technologies such as LangChain, LLMs, RAG, and more.
         </span>
       </p>
 
