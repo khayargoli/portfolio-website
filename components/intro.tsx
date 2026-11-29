@@ -66,7 +66,7 @@ export default function Intro() {
         <span className="font-bold">Hello, I'm Biswas.</span> I'm a{" "}
         <span className="font-bold">freelance software engineer</span> with{" "}
         <span className="font-bold">10 years</span> of experience. I enjoy
-        building <span className="italic">web & mobile applications</span>.
+        building <span className="italic">web & mobile applications, as well as AI-powered solutions</span>.
         {/*         My focus is{" "} <span className="font-extrabold">Angular/React (TypeScript)</span> */}
       </motion.h1>
 
