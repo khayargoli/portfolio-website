@@ -33,11 +33,6 @@ export default function About() {
         workflows, and solve real-world problems.
       </p>
 
-      <p className="mb-3 font-light">
-        I enjoy experimenting with AI technologies, and finding practical ways to bring AI capabilities into
-        everyday software. I also leverage AI tools to improve development speed,
-        enhance code quality, and solve problems more efficiently.
-      </p>
 
       <p className="mb-3 font-light">
         Whether it's creating pixel-perfect UIs, optimizing performance,
@@ -54,7 +49,7 @@ export default function About() {
         </span>
         , along with experience in{" "}
         <span className="font-medium">
-          LLMs, RAG, Prompt Engineering and AI Integration.
+          Python, LangChain, LLMs, RAG, Prompt Engineering and AI Integration.
         </span>
       </p>
 
@@ -64,9 +59,11 @@ export default function About() {
         <span className="font-medium">
           exploring new tech trends, experimenting with side projects,
         </span>{" "}
-        or enjoying a good cup of coffee. Let's build something{" "}
-        <span className="font-medium">amazing together!</span>
+        or enjoying a good cup of coffee.
       </p>
+
+      <p className="mt-3 font-light">Let's build something{" "}
+        <span className="font-medium">amazing together!</span></p>
     </motion.section>
 
   );
