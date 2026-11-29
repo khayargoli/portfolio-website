@@ -26,11 +26,9 @@ export default function About() {
           Web and Mobile applications, as well as AI-powered solutions.
         </span>{" "}
         I like working with modern frameworks and technologies to build fast,
-        responsive, and engaging web and mobile apps. I'm also passionate about{" "}
-        <span className="font-medium">AI engineering</span>, exploring how
-        technologies like Large Language Models (LLMs), RAG, and prompt
-        engineering can be used to build intelligent applications, automate
-        workflows, and solve real-world problems.
+        responsive, and engaging web and mobile apps. My expertise also extends to
+        <span className="font-medium">{" "}AI engineering</span>, including <span className="font-medium">Large Language Models (LLMs)</span>, <span className="font-medium">Retrieval-Augmented Generation (RAG)</span>, <span className="font-medium">prompt engineering</span>, and <span className="font-medium">AI API integrations</span>.
+        I build intelligent applications that leverage AI to automate workflows, enhance user experiences, and solve real-world business challenges.
       </p>
 
 
@@ -49,16 +47,16 @@ export default function About() {
         </span>
         , along with experience in{" "}
         <span className="font-medium">
-          Python, LangChain, LLMs, RAG, Prompt Engineering and AI Integration.
+          Python, LangChain, LLMs, RAG
         </span>
       </p>
 
       <p className="font-light">
         <span className="italic">When I'm not coding</span>, you'll probably
         find me{" "}
-        <span className="font-medium">
-          exploring new tech trends, experimenting with side projects,
-        </span>{" "}
+
+        exploring new tech trends, experimenting with side projects,
+        {" "}
         or enjoying a good cup of coffee.
       </p>
 
