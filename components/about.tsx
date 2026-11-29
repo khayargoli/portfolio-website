@@ -47,7 +47,7 @@ export default function About() {
         </span>
         , along with experience in{" "}
         <span className="font-medium">
-          Python, LangChain, LLMs, RAG
+          Python, LangChain, LLMs, RAG.
         </span>
       </p>
 
