@@ -43,7 +43,7 @@ export default function About() {
       <p className="mb-3">
         My core stack is{" "}
         <span className="font-medium">
-          Next.js/react, react-native (mobile apps), TypeScript, Node.js/Express, and MySQL/PostgreSQL
+          Next.js/react, react-native (mobile apps), TypeScript, Node.js/Express, and MySQL/Postgres
         </span>
         , along with experience in{" "}
         <span className="font-medium">
