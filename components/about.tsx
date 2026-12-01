@@ -30,14 +30,6 @@ export default function About() {
         I build intelligent applications that leverage AI to automate workflows, enhance user experiences, and solve real-world business challenges.
       </p>
 
-      <p className="mb-3 font-light">
-        Whether it&apos;s creating pixel-perfect UIs, optimizing performance,
-        integrating AI-powered features, or solving tricky challenges, I&apos;m
-        always up for it! My favorite part of programming is the problem-solving
-        aspect. I love the feeling of finally figuring out a solution to a
-        problem.
-      </p>
-
       <p className="mb-3">
         My core stack is{" "}
         <span className="font-medium">

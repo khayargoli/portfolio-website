@@ -18,3 +18,18 @@ html.dark {
   background: #fbe2e3;
   color: #111827;
 }
+
+/* Project preview enlarge keeps action buttons available on top of the image */
+.project-image-preview {
+  visibility: hidden;
+}
+
+.group:hover .project-image-preview {
+  visibility: visible;
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.group:hover .project-image-preview-inner {
+  transform: scale(1);
+}
