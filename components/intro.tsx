@@ -33,6 +33,7 @@ export default function Intro() {
               type: "tween",
               duration: 0.2,
             }}
+            className="h-36 w-36 overflow-hidden rounded-full border-[0.35rem] border-gray-100 bg-transparent"
           >
             <Image
               src="/pp6.png"
@@ -42,7 +43,7 @@ export default function Intro() {
               quality={80}
               priority
               sizes="144px"
-              className="h-36 w-36 rounded-full object-cover border-[0.35rem] border-gray-100"
+              className="h-full w-full object-cover"
             />
           </motion.div>
 
