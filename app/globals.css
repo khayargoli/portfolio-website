@@ -13,3 +13,8 @@ html.dark {
 .borderBlack {
   @apply border border-black/10;
 }
+
+::selection {
+  background: #fbe2e3;
+  color: #111827;
+}

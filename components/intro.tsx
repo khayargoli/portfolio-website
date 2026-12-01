@@ -5,11 +5,14 @@ import React from "react";
 import { motion } from "framer-motion";
 import Link from "next/link";
 import { BsArrowRight, BsLinkedin } from "react-icons/bs";
-import { HiDownload } from "react-icons/hi";
 import { FaGithubSquare } from "react-icons/fa";
 import { useSectionInView } from "@/lib/hooks";
 import { useActiveSectionContext } from "@/context/active-section-context";
 import { BiLogoUpwork } from "react-icons/bi";
+import { profile } from "@/lib/profile";
+
+const iconLinkClass =
+  "bg-white p-4 text-gray-700 flex items-center text-[1.35rem] rounded-full outline-none focus-visible:ring-2 focus-visible:ring-gray-400 hover:scale-110 hover:text-gray-950 active:scale-105 transition borderBlack dark:bg-white/10 dark:text-white/80";
 
 export default function Intro() {
   const { ref } = useSectionInView("Home", 0.5);
@@ -19,7 +22,7 @@ export default function Intro() {
     <section
       ref={ref}
       id="home"
-      className="mb-28 max-w-[50rem] text-center sm:mb-0 scroll-mt-[100rem]"
+      className="mb-28 w-full max-w-[44rem] text-center sm:mb-0 scroll-mt-[100rem]"
     >
       <div className="flex items-center justify-center">
         <div className="relative">
@@ -33,11 +36,12 @@ export default function Intro() {
           >
             <Image
               src="/pp6.png"
-              alt="Biswas portrait"
-              width="800"
-              height="800"
-              quality="100"
-              priority={true}
+              alt="Biswas Khayargoli"
+              width={288}
+              height={288}
+              quality={80}
+              priority
+              sizes="144px"
               className="h-36 w-36 rounded-full object-cover border-[0.35rem] border-gray-100"
             />
           </motion.div>
@@ -52,6 +56,7 @@ export default function Intro() {
               delay: 0.1,
               duration: 0.7,
             }}
+            aria-hidden
           >
             👋
           </motion.span>
@@ -59,71 +64,77 @@ export default function Intro() {
       </div>
 
       <motion.h1
-        className="mb-10 mt-4 px-4 text-2xl font-medium !leading-[1.5] sm:text-4xl"
+        className="mb-6 mt-6 w-full px-4 text-[1.85rem] font-medium leading-[1.15] text-balance sm:text-[3.15rem]"
         initial={{ opacity: 0, y: 100 }}
         animate={{ opacity: 1, y: 0 }}
       >
-        <span className="font-bold">Hello, I'm Biswas.</span> I'm a{" "}
-        <span className="font-bold">freelance software engineer</span> with{" "}
-        <span className="font-bold">10 years</span> of experience. I enjoy
-        building <span className="italic">web & mobile applications, as well as AI-powered solutions</span>.
-        {/*         My focus is{" "} <span className="font-extrabold">Angular/React (TypeScript)</span> */}
+        <span className="mb-5 block text-2xl font-bold tracking-tight text-gray-950 dark:text-white sm:text-3xl">
+          Hello, I&apos;m Biswas.
+        </span>
+        I ship web apps, mobile apps, and AI features that hold up in production.
       </motion.h1>
 
+      <motion.p
+        className="mb-8 inline-flex items-center gap-2 rounded-full border border-black/10 bg-white/70 px-4 py-1.5 text-sm text-gray-700 dark:bg-white/10 dark:text-white/80"
+        initial={{ opacity: 0, y: 40 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ delay: 0.05 }}
+      >
+        <span className="h-2 w-2 rounded-full bg-emerald-500" aria-hidden />
+        {profile.availability}
+      </motion.p>
+
       <motion.div
-        className="flex flex-col sm:flex-row items-center justify-center gap-2 px-4 text-lg font-medium"
+        className="flex flex-col items-center justify-center gap-3 px-4 text-lg font-medium"
         initial={{ opacity: 0, y: 100 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{
           delay: 0.1,
         }}
       >
-        {/*         <Link
+        <Link
           href="#contact"
-          className="group bg-gray-900 text-white px-7 py-3 flex items-center gap-2 rounded-full outline-none focus:scale-110 hover:scale-110 hover:bg-gray-950 active:scale-105 transition"
+          className="group bg-gray-900 text-white px-7 py-3 flex items-center gap-2 rounded-full outline-none focus-visible:ring-2 focus-visible:ring-gray-400 focus-visible:ring-offset-2 hover:scale-105 hover:bg-gray-950 active:scale-100 transition dark:bg-white dark:text-gray-950"
           onClick={() => {
             setActiveSection("Contact");
             setTimeOfLastClick(Date.now());
           }}
         >
-          Contact me here{" "}
+          Contact me
           <BsArrowRight className="opacity-70 group-hover:translate-x-1 transition" />
         </Link>
 
-        <a
-          className="group bg-white px-7 py-3 flex items-center gap-2 rounded-full outline-none focus:scale-110 hover:scale-110 active:scale-105 transition cursor-pointer borderBlack dark:bg-white/10"
-          href="/cv.pdf"
-          download
-        >
-          Download CV{" "}
-          <HiDownload className="opacity-60 group-hover:translate-y-1 transition" />
-        </a>
+        <div className="flex items-center gap-2">
+          <a
+            className={iconLinkClass}
+            href={profile.linkedin}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Biswas on LinkedIn"
+          >
+            <BsLinkedin />
+          </a>
 
-        <a
-          className="bg-white p-4 text-gray-700 hover:text-gray-950 flex items-center gap-2 rounded-full focus:scale-[1.15] hover:scale-[1.15] active:scale-105 transition cursor-pointer borderBlack dark:bg-white/10 dark:text-white/60"
-          href="https://www.linkedin.com/in/biswas-khayargoli-3311biswas/"
-          target="_blank"
-        >
-          <BsLinkedin />
-        </a>
- */}
-        <a
-          className="bg-white p-4 text-gray-700 flex items-center gap-2 text-[1.35rem] rounded-full focus:scale-[1.15] hover:scale-[1.15] hover:text-gray-950 active:scale-105 transition cursor-pointer borderBlack dark:bg-white/10 dark:text-white/60"
-          href="https://www.upwork.com/freelancers/~01459b52cca83e532c"
-          target="_blank"
-        >
-          <BiLogoUpwork />
-        </a>
+          <a
+            className={iconLinkClass}
+            href={profile.upwork}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Biswas on Upwork"
+          >
+            <BiLogoUpwork />
+          </a>
 
-        <a
-          className="bg-white p-4 text-gray-700 flex items-center gap-2 text-[1.35rem] rounded-full focus:scale-[1.15] hover:scale-[1.15] hover:text-gray-950 active:scale-105 transition cursor-pointer borderBlack dark:bg-white/10 dark:text-white/60"
-          href="https://github.com/khayargoli"
-          target="_blank"
-        >
-          <FaGithubSquare />
-        </a>
-
-
+          <a
+            className={iconLinkClass}
+            href={profile.github}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Biswas on GitHub"
+          >
+            <FaGithubSquare />
+          </a>
+        </div>
       </motion.div>
     </section>
   );

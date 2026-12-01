@@ -9,10 +9,9 @@ export default function About() {
   const { ref } = useSectionInView("About");
 
   return (
-
     <motion.section
       ref={ref}
-      className="mb-28 max-w-[45rem] text-center leading-8 sm:mb-40 scroll-mt-28"
+      className="mb-28 w-full max-w-[45rem] text-center leading-8 sm:mb-40 scroll-mt-28"
       initial={{ opacity: 0, y: 100 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ delay: 0.175 }}
@@ -31,10 +30,9 @@ export default function About() {
         I build intelligent applications that leverage AI to automate workflows, enhance user experiences, and solve real-world business challenges.
       </p>
 
-
       <p className="mb-3 font-light">
-        Whether it's creating pixel-perfect UIs, optimizing performance,
-        integrating AI-powered features, or solving tricky challenges, I'm
+        Whether it&apos;s creating pixel-perfect UIs, optimizing performance,
+        integrating AI-powered features, or solving tricky challenges, I&apos;m
         always up for it! My favorite part of programming is the problem-solving
         aspect. I love the feeling of finally figuring out a solution to a
         problem.
@@ -52,17 +50,15 @@ export default function About() {
       </p>
 
       <p className="font-light">
-        <span className="italic">When I'm not coding</span>, you'll probably
-        find me{" "}
-
-        exploring new tech trends, experimenting with side projects,
-        {" "}
+        <span className="italic">When I&apos;m not coding</span>, you&apos;ll probably
+        find me exploring new tech trends, experimenting with side projects,
         or enjoying a good cup of coffee.
       </p>
 
-      <p className="mt-3 font-light">Let's build something{" "}
-        <span className="font-medium">amazing together!</span></p>
+      <p className="mt-3 font-light">
+        Let&apos;s build something{" "}
+        <span className="font-medium">amazing together!</span>
+      </p>
     </motion.section>
-
   );
 }
