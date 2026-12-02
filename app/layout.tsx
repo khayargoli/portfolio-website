@@ -1,6 +1,6 @@
 import Header from "@/components/header";
 import "./globals.css";
-import { DM_Sans } from "next/font/google";
+import { Barrio, DM_Sans } from "next/font/google";
 import ActiveSectionContextProvider from "@/context/active-section-context";
 import Footer from "@/components/footer";
 import ThemeSwitch from "@/components/theme-switch";
@@ -15,6 +15,13 @@ const dmSans = DM_Sans({
   subsets: ["latin"],
   weight: ["400", "500", "700"],
   display: "swap",
+});
+
+const barrio = Barrio({
+  subsets: ["latin"],
+  weight: "400",
+  display: "swap",
+  variable: "--font-barrio",
 });
 
 const siteUrl = getSiteUrl();
@@ -64,7 +71,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" className="!scroll-smooth">
+    <html lang="en" className={`!scroll-smooth ${barrio.variable}`}>
       <body
         className={`${dmSans.className} bg-gray-50 text-gray-950 relative overflow-x-clip pt-28 sm:pt-36 dark:bg-gray-900 dark:text-gray-50 dark:text-opacity-90`}
       >
