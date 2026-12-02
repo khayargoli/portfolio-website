@@ -69,7 +69,7 @@ export default function Intro() {
         initial={{ opacity: 0, y: 100 }}
         animate={{ opacity: 1, y: 0 }}
       >
-        <span className="mb-5 block text-2xl font-bold tracking-tight text-gray-950 dark:text-white sm:text-3xl">
+        <span className="mb-5 block font-barrio text-2xl font-normal tracking-tight text-gray-950 dark:text-white sm:text-3xl">
           Hello, I&apos;m Biswas.
         </span>
         I ship web apps, mobile apps, and AI features that hold up in production.
