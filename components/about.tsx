@@ -20,14 +20,18 @@ export default function About() {
       <SectionHeading>About me</SectionHeading>
 
       <p className="mb-3 font-light">
-        As a freelance software engineer, I specialize in building{" "}
+        As a freelance software engineer, I specialize in{" "}
         <span className="font-medium">
-          Web and Mobile applications, as well as AI-powered solutions.
+          web and mobile applications plus AI-powered solutions.
         </span>{" "}
-        I like working with modern frameworks and technologies to build fast,
-        responsive, and engaging web and mobile apps. My expertise also extends to
-        <span className="font-medium">{" "}AI engineering</span>, including <span className="font-medium">Large Language Models (LLMs)</span>, <span className="font-medium">Retrieval-Augmented Generation (RAG)</span>, <span className="font-medium">prompt engineering</span>, and <span className="font-medium">AI API integrations</span>.
-        I build intelligent applications that leverage AI to automate workflows, enhance user experiences, and solve real-world business challenges.
+        I work with modern frameworks to create fast, responsive, engaging apps,
+        and apply{" "}
+        <span className="font-medium">AI engineering</span>, including{" "}
+        <span className="font-medium">LLMs</span>,{" "}
+        <span className="font-medium">RAG</span>,{" "}
+        <span className="font-medium">prompt engineering</span>, and{" "}
+        <span className="font-medium">API integrations</span>, to automate
+        workflows, improve user experiences, and solve real business challenges.
       </p>
 
       <p className="mb-3">
