@@ -8,7 +8,10 @@ module.exports = {
   theme: {
     extend: {
       fontFamily: {
-        barrio: ["var(--font-barrio)", "cursive"],
+        "nanum-gothic-coding": [
+          "var(--font-nanum-gothic-coding)",
+          "monospace",
+        ],
       },
       backgroundImage: {
         "gradient-radial": "radial-gradient(var(--tw-gradient-stops))",

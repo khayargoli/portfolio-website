@@ -1,6 +1,6 @@
 import Header from "@/components/header";
 import "./globals.css";
-import { Barrio, DM_Sans } from "next/font/google";
+import { DM_Sans, Nanum_Gothic_Coding } from "next/font/google";
 import ActiveSectionContextProvider from "@/context/active-section-context";
 import Footer from "@/components/footer";
 import ThemeSwitch from "@/components/theme-switch";
@@ -17,11 +17,11 @@ const dmSans = DM_Sans({
   display: "swap",
 });
 
-const barrio = Barrio({
+const nanumGothicCoding = Nanum_Gothic_Coding({
   subsets: ["latin"],
-  weight: "400",
+  weight: ["400", "700"],
   display: "swap",
-  variable: "--font-barrio",
+  variable: "--font-nanum-gothic-coding",
 });
 
 const siteUrl = getSiteUrl();
@@ -71,7 +71,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" className={`!scroll-smooth ${barrio.variable}`}>
+    <html lang="en" className={`!scroll-smooth ${nanumGothicCoding.variable}`}>
       <body
         className={`${dmSans.className} bg-gray-50 text-gray-950 relative overflow-x-clip pt-28 sm:pt-36 dark:bg-gray-900 dark:text-gray-50 dark:text-opacity-90`}
       >
