@@ -8,7 +8,7 @@ module.exports = {
   theme: {
     extend: {
       fontFamily: {
-        "geist-pixel": ["var(--font-geist-pixel-square)", "monospace"],
+        "noto-sans-limbu": ["var(--font-noto-sans-limbu)", "sans-serif"],
       },
       backgroundImage: {
         "gradient-radial": "radial-gradient(var(--tw-gradient-stops))",

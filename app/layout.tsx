@@ -1,7 +1,6 @@
 import Header from "@/components/header";
 import "./globals.css";
-import { DM_Sans } from "next/font/google";
-import { GeistPixelSquare } from "geist/font/pixel/square";
+import { DM_Sans, Noto_Sans_Limbu } from "next/font/google";
 import ActiveSectionContextProvider from "@/context/active-section-context";
 import Footer from "@/components/footer";
 import ThemeSwitch from "@/components/theme-switch";
@@ -16,6 +15,13 @@ const dmSans = DM_Sans({
   subsets: ["latin"],
   weight: ["400", "500", "700"],
   display: "swap",
+});
+
+const notoSansLimbu = Noto_Sans_Limbu({
+  subsets: ["latin"],
+  weight: "400",
+  display: "swap",
+  variable: "--font-noto-sans-limbu",
 });
 
 const siteUrl = getSiteUrl();
@@ -65,7 +71,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" className={`!scroll-smooth ${GeistPixelSquare.variable}`}>
+    <html lang="en" className={`!scroll-smooth ${notoSansLimbu.variable}`}>
       <body
         className={`${dmSans.className} bg-gray-50 text-gray-950 relative overflow-x-clip pt-28 sm:pt-36 dark:bg-gray-900 dark:text-gray-50 dark:text-opacity-90`}
       >
