@@ -18,7 +18,7 @@ const facts = [
   { label: "Live", value: "askmypdfs.vercel.app" },
   {
     label: "Stack",
-    value: "Next.js, TypeScript, Supabase, pgvector, FastAPI, Voyage, xAI",
+    value: "Next.js, TypeScript, Supabase, pgvector, Python, FastAPI, Voyage, xAI",
   },
 ];
 

@@ -95,7 +95,7 @@ export const projectsData: ProjectItem[] = [
     description:
       "Upload PDFs, ask questions, and get answers that cite the page they came from. Hybrid retrieval, a FastAPI ingest worker, and a separate library for each user.",
     role: "Designed and built the product",
-    tags: ["Next.js", "TypeScript", "Supabase", "pgvector", "FastAPI", "RAG", "Voyage", "xAI"],
+    tags: ["Next.js", "TypeScript", "Supabase", "pgvector", "Python", "FastAPI", "RAG", "Voyage", "xAI"],
     imageUrl: askmypdfs,
     link: "https://askmypdfs.vercel.app/",
     featured: true,
