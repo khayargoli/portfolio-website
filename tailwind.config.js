@@ -8,10 +8,7 @@ module.exports = {
   theme: {
     extend: {
       fontFamily: {
-        "nanum-gothic-coding": [
-          "var(--font-nanum-gothic-coding)",
-          "monospace",
-        ],
+        "geist-pixel": ["var(--font-geist-pixel-square)", "monospace"],
       },
       backgroundImage: {
         "gradient-radial": "radial-gradient(var(--tw-gradient-stops))",
