@@ -111,6 +111,7 @@ export const projectsData: ProjectItem[] = [
     imageUrl: vybestamps,
     link: "https://vybestamps.com",
     featured: true,
+    caseStudy: "/work/vybestamps",
   },
   {
     title: "Stamp Out Spiking",
@@ -122,6 +123,7 @@ export const projectsData: ProjectItem[] = [
     imageUrl: stampoutspiking,
     link: "https://stampoutspiking.org/",
     featured: true,
+    caseStudy: "/work/stamp-out-spiking",
   },
   {
     title: "Fizno",
@@ -133,6 +135,7 @@ export const projectsData: ProjectItem[] = [
     imageUrl: fizno,
     link: "https://fizno.com",
     featured: true,
+    caseStudy: "/work/fizno",
   },
   {
     title: "WÖRK",
@@ -144,6 +147,7 @@ export const projectsData: ProjectItem[] = [
     imageUrl: work,
     link: "https://woerk.app",
     featured: true,
+    caseStudy: "/work/woerk",
   },
   {
     title: "KeyBalance",
@@ -155,6 +159,7 @@ export const projectsData: ProjectItem[] = [
     imageUrl: keybalance,
     link: "https://keybalance.com",
     featured: true,
+    caseStudy: "/work/keybalance",
   },
   {
     title: "ChillWhales",
