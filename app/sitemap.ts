@@ -13,5 +13,25 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: `${siteUrl}/work/askmypdfs`,
       lastModified: new Date(),
     },
+    {
+      url: `${siteUrl}/work/vybestamps`,
+      lastModified: new Date(),
+    },
+    {
+      url: `${siteUrl}/work/stamp-out-spiking`,
+      lastModified: new Date(),
+    },
+    {
+      url: `${siteUrl}/work/fizno`,
+      lastModified: new Date(),
+    },
+    {
+      url: `${siteUrl}/work/woerk`,
+      lastModified: new Date(),
+    },
+    {
+      url: `${siteUrl}/work/keybalance`,
+      lastModified: new Date(),
+    },
   ];
 }
